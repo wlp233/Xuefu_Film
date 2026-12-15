@@ -2,6 +2,8 @@
 
 **[打开三维校园](https://wlp233.github.io/Xuefu_Film/)　·　[直接走进教室](https://wlp233.github.io/Xuefu_Film/#room)**
 
+> **想下载或编辑 Blender 源文件？[看下载说明](BLENDER-SOURCES.md)。** 13 个 `.blend` 场景在 [v1.0 发布页](https://github.com/wlp233/Xuefu_Film/releases/tag/v1.0) 的 `Xuefu-Scenes.zip` 与 `Xuefu-Assets.zip` 附件中。**页面上的 Code → Download ZIP 不含 `.blend`。**
+
 用电脑或手机浏览。拖动旋转，滚轮或双指缩放，点击地点标记飞往校门、图书馆、一峰楼或操场。进入教室后可在后排、讲台、窗边手记和走廊之间切换，也可以拖动环视。电脑支持 W A S D 或方向键移动。
 
 网页版从影片的校园与教室 Blender 工程导出，采用独立加载的三维网格。教室是创作还原，教学楼上的入口仅用于导览。树冠使用原场景的多视角渲染贴图，周边建筑保留简化体块。请使用支持 WebGL 2 和 DecompressionStream 的现代浏览器。
@@ -16,7 +18,9 @@
 
 前 48 秒由 13 个 Blender 场景组成，最后 8 秒用月夜和星轨两张校园实拍做分层动画。建筑和地形依据照片与地图重建，室内与周边街区有艺术化处理。这是个人创作，场景不具备测绘精度。
 
-## 下载与打开
+## 下载影片、Blender 源文件与制作工程
+
+**要下载或编辑 13 个 Blender 场景，请先看[《下载 Blender 源文件》](BLENDER-SOURCES.md)。** 源工程放在 [v1.0 发布页](https://github.com/wlp233/Xuefu_Film/releases/tag/v1.0) 的附件里，不在绿色 Code → Download ZIP 中。
 
 | 想做的事 | 从 [v1.0](https://github.com/wlp233/Xuefu_Film/releases/tag/v1.0) 下载 | 操作 |
 | --- | --- | --- |
@@ -24,7 +28,7 @@
 | 改剪片子、调音量 | [剪辑包 · 582 MB](https://github.com/wlp233/Xuefu_Film/releases/download/v1.0/Xuefu-Edit.zip) | 完整解压，打开 `风过一峰/风过一峰_剪辑工程.blend`。包内有 15 个有画无声的分镜和 3 条音轨。见[剪辑说明](剪辑说明.md)。 |
 | 研究配乐 | [音乐包 · 172 MB](https://github.com/wlp233/Xuefu_Film/releases/download/v1.0/Xuefu-Music.zip) | 下载本仓库源码，把音乐包解压到仓库根目录，与 `audio/music/` 合并。 |
 
-上述包有相同的制作说明，合并时保留任意一份即可。[SHA-256 校验值](https://github.com/wlp233/Xuefu_Film/releases/download/v1.0/SHA256SUMS.txt) 可用于确认下载完整。GitHub 自带的 Source code 下载只含源码及文档。
+上述包有相同的制作说明，合并时保留任意一份即可。[SHA-256 校验值](https://github.com/wlp233/Xuefu_Film/releases/download/v1.0/SHA256SUMS.txt) 可用于确认下载完整。GitHub 页面上绿色 **Code → Download ZIP** 下载的是源码和文档，**不包含 `.blend` 源工程**，请从 Release 附件下载。
 
 ## 制作笔记
 
