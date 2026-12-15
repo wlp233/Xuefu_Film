@@ -1,0 +1,9 @@
+# For Python 3.12 postproduction. The scene scripts use Blender Python.
+Pillow>=10
+av>=14
+imageio-ffmpeg>=0.6
+numpy>=1.26
+opencv-python-headless>=4.10
+scipy>=1.13
+soundfile>=0.12
+requests>=2.32
