@@ -1,5 +1,13 @@
 # 风过一峰 · 学府校区
 
+**[打开三维校园](https://wlp233.github.io/Xuefu_Film/)　·　[直接走进教室](https://wlp233.github.io/Xuefu_Film/#room)**
+
+用电脑或手机浏览。拖动旋转，滚轮或双指缩放，点击地点标记飞往校门、图书馆、一峰楼或操场。进入教室后可在后排、讲台、窗边手记和走廊之间切换，也可以拖动环视。电脑支持 W A S D 或方向键移动。
+
+网页版从影片的校园与教室 Blender 工程导出，采用独立加载的三维网格。教室是创作还原，教学楼上的入口仅用于导览。树冠使用原场景的多视角渲染贴图，周边建筑保留简化体块。请使用支持 WebGL 2 和 DecompressionStream 的现代浏览器。
+
+网页资源存放在 [docs](docs/) 中，由 GitHub Pages 直接发布。可在仓库根目录执行 `python -m http.server 8000 --directory docs`，再打开 `http://localhost:8000/` 预览。网页使用 [Three.js 0.180.0](docs/vendor/three.LICENSE.txt)，运行库和模型均随站点提供。
+
 ![校园鸟瞰、一峰楼与天文台星轨](docs/cover.jpg)
 
 一架纸飞机从教室窗边出发，掠过泉州一中学府校区的跑道。镜头升到古城上空，日光渐暗，最后停在天文台的星轨下。
